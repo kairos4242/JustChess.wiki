@@ -1,0 +1,6 @@
+- each chess game a metaphor for larger story
+- player always playing black ? Symbolic for always on the receiving end, external locus
+- first game regular, happy
+- second game lose queen symbol for breakup?
+- game with factories for introduction of commentary on labour
+- include fairy chess puzzles, can do puzzles with a timer mechanic that kills you in x turns (for mate in x puzzles)
