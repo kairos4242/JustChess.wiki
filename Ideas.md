@@ -4,3 +4,4 @@
 - second game lose queen symbol for breakup?
 - game with factories for introduction of commentary on labour
 - include fairy chess puzzles, can do puzzles with a timer mechanic that kills you in x turns (for mate in x puzzles)
+-unfair game where opponent has twice as many pieces but plays stupid so you beat them?
