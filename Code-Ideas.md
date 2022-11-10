@@ -1,1 +1,2 @@
 - Generic movement schema and attack schema objects to feed into move_is_legal?
+- Need to add en passant
